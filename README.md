@@ -1,6 +1,6 @@
 # Order API
 
-API REST para gerenciamento de pedidos desenvolvida em **Node.js**, utilizando **Express**, **MongoDB** e **JWT**.
+API REST para o gerenciamento de pedidos desenvolvida em **Node.js**, utilizando **Express**, **MongoDB** e **JWT**.
 
 ## Tecnologias utilizadas
 
